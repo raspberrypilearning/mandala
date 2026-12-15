@@ -11,7 +11,7 @@ Create another mandala easily using your optimised code blocks.
 
 --- task ---
 
-**Choose:** Add another costume. Here the **Earth** costume has been chosen.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![The Earth costume from the Scratch library.](images/earth_costume.png)
 
@@ -55,21 +55,23 @@ Reorder your costumes, so that all the ones filled with white are at the top, an
 
 --- task ---
 
-Change which costume the mandala switches to so that you can colour your new mandalas. In the example project, there are four mandalas so we changed the costume number from '1' to '4'
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![The shape sprite.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**Test:** Switch to one of your new costumes and click the green flag to see the pattern that is generated.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 
