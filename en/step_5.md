@@ -2,43 +2,22 @@
 
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex-basis: 200px; flex-grow: 1; margin-right: 15px;">
-Give  the user the opportunity to colour different parts of the mandalas.
+Click the petals to colour your mandala.
 </div>
 <div>
-![](images/step_7.gif){:width="300px"}
+![The white petal and its purple costume.](images/costumes.png)
 </div>
 </div>
 
 --- task ---
 
-Look at the current costumes for your **shape** sprite. You will see that there are two costumes, one white and the other filled in.
-
-![Two costumes for the sprite.](images/costumes.png)
-
---- /task ---
-
---- task ---
-
-Add a `when this sprite clicked`{:class="block3events"} block, and then use the `+`{:class="block3operators"} operator to change the costume number.
+Make each petal switch to the purple costume, `costume2`{:class="block3looks"}, when you click it. Change its colour a little with each click.
 
 ![The shape sprite.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-switch costume to ((answer) + (1))
-```
-
---- /task ---
-
---- task ---
-
-Add a `change color effect`{:class="block3looks"} block to this script, so that each time the sprite is clicked, the colour changes a little.
-
-![The shape sprite.](images/shape_sprite.png)
-
-```blocks3
-when this sprite clicked
-switch costume to ((answer) + (1))
+switch costume to (costume2 v)
 change [color v] effect by (25)
 ```
 
@@ -50,18 +29,16 @@ Create the kind of colouring effect you want by changing your `ghost`{:class="bl
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**Test:** Click the flag, choose your costume, and then try clicking on the clones to change their colours. 
-
-![A mandala made of hearts that have been coloured in a variety of different colours.](images/coloured_mandala.png)
-
-You should get a kaleidoscope effect when colours are layered on top of each other.
+Click the green flag to draw the white petals. Click a petal to colour it, then click it again to see its colour change.
 
 --- /task ---
 
 If you like the mandala you have created then you can **right-click** on the stage, and choose to save the image.
 
-![The contect menu appears when the Stage is right-clicked, and the 'Save Image As' option is highlighted.](images/save_mandala.png)
+![The Stage menu with 'Save Image As' highlighted.](images/save_mandala.png)
 
 --- save ---
