@@ -58,8 +58,6 @@ Add another input called `turn`{:class="block3myblocks"}. Then, as well as movin
 
 Add the new input to your code:
 
-![The shape sprite.](images/shape_sprite.png)
-
 ```blocks3
 define pattern: repeat (repeat) size (size) move (move) turn (turn)
 repeat (repeat)
@@ -82,7 +80,7 @@ end
 
 Try playing around with different numbers in your `pattern`{:class="block3myblocks"}. You can reset the position and size of your sprite anytime you like.
 
-![Image of the sprites' attribute box with the size, x coordinate, and y coordinate all set to zero.](images/reset-attributes.png)
+![The sprite properties show size 100%, x 0 and y 0.](images/reset-attributes.png)
 
 ```blocks3
 when flag clicked
@@ -95,8 +93,6 @@ pattern repeat (3) size (0) move (0) turn (60) ::custom
 
 Beneath your `when flag clicked`{:class="block3events"} block, add in a few more **calls** to your `pattern`{:class="block3myblocks"}.
 
-![The shape sprite.](images/shape_sprite.png)
-
 ```blocks3
 when flag clicked
 pattern repeat (3) size (0) move (0) turn (60) ::custom
@@ -106,9 +102,11 @@ pattern repeat (6) size (10) move (90) turn (30) ::custom
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**Test:** Click the green flag, and see what pattern is produced. You can change the numbers to experiment with patterns that you like, or even add in more calls to your `pattern`{:class="block3myblocks"}.
+Click the green flag to see your mandala. Try different numbers in your `pattern`{:class="block3myblocks"} calls to change its shape.
 
 --- /task ---
 
