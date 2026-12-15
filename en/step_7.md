@@ -5,14 +5,15 @@
 Everyone is different. Give the person using your mandala program a choice based on what they find most peaceful.
 </div>
 <div>
-![](images/step_6.gif){:width="300px"}
+![Choosing 3 draws a butterfly mandala.](images/mandala_demo.gif){:width="300px"}
 </div>
 </div>
 
+## Step 1
 
 --- task ---
 
-Add an `ask and wait`{:class="block3sensing"} block beneath the `when flag clicked`{:class="block3events"} and choose the text for your question, like the example below.
+Ask the player to choose a shape when the green flag is clicked. Number the choices in the same order as your white costumes. Use the `answer`{:class="block3sensing"} to choose the costume for the pattern.
 
 ![The shape sprite.](images/shape_sprite.png)
 
@@ -20,6 +21,7 @@ Add an `ask and wait`{:class="block3sensing"} block beneath the `when flag click
 when flag clicked
 + hide
 + ask [What feels most peaceful to you today? (1) abstract shapes (2) the earth (3) butterflies (4) love] and wait
++ switch costume to (answer)
 show
 setup: size (60) ghost (50) y (10) move (10) ::custom
 pattern: repeat (3) size (10) move (5) turn (60) ::custom
@@ -30,30 +32,27 @@ hide
 
 --- /task ---
 
+## Step 2
+
 --- task ---
 
-Add a `switch costume to`{:class="block3looks"} `answer`{:class="block3sensing"} block underneath the `ask and wait`{:class="block3sensing"} block. 
-
-![The shape sprite.](images/shape_sprite.png)
+Make each clicked clone switch to the coloured version of the player's shape. Add the number of white costumes to the `answer`{:class="block3sensing"}. The example has four white costumes, so butterfly number 3 has its coloured partner at number 7.
 
 ```blocks3
-when flag clicked
-hide
-ask [What feels most peaceful to you today? (1) abstract shapes (2) the earth (3) butterflies (4) love] and wait
-+ switch costume to (answer)
-show
-setup: (60) (50) (10) (10) ::custom
-pattern: (3) (10) (5) (60) ::custom
-pattern: (5) (10) (45) (30) ::custom
-pattern: (6) (10) (90) (30) ::custom
-hide
+when this sprite clicked
++ switch costume to ((answer) + (4))
+change [color v] effect by (25)
 ```
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**Test**: Try your mandala project by clicking the flag and choosing a number.
+Click the green flag and enter a number from your question. Click a shape to colour it. Try again with a different number to see another mandala.
+
+![A heart mandala after the player has clicked several hearts to colour them.](images/coloured_mandala.png)
 
 --- /task ---
 
