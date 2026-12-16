@@ -1,6 +1,6 @@
-## पुढे काय?
+## What can you do now?
 
-[Further Scratch](https://projects.raspberrypi.org/mr-IN/pathways/further-scratch) मार्गाचे अनुसरण करत असलात, तर तुम्ही [झुंडी, शाळा, आणि कळप](https://projects.raspberrypi.org/mr-IN/projects/swarms-schools-flocks) प्रोजेक्टवर जाऊ शकता. या प्रोजेक्टमध्ये, तुम्ही एक गेम बनवाल जो प्राण्यांच्या गटाचे सिम्युलेशन बनवतो.
+Continue the [Further Scratch](https://projects.raspberrypi.org/en/pathways/further-scratch) pathway, with the [Swarms, schools, and flocks](https://projects.raspberrypi.org/en/projects/swarms-schools-flocks) project. या प्रोजेक्टमध्ये, तुम्ही एक गेम बनवाल जो प्राण्यांच्या गटाचे सिम्युलेशन बनवतो.
 
 --- print-only ---
 
@@ -16,5 +16,4 @@
 
 --- /no-print ---
 
-तुम्हाला Scratch एक्स्प्लोर करण्यात आणखी मजा हवी असेल, तर तुम्ही [या प्रोजेक्टपैकी](https://projects.raspberrypi.org/mr-IN/projects?software%5B%5D=scratch&curriculum%5B%5D=%201) कशाचाही वापर करू शकता.
-
+Or, try out any of [these Scratch projects](https://projects.raspberrypi.org/en/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).

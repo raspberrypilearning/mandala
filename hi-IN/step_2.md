@@ -17,13 +17,9 @@
 
 --- /task ---
 
-आपको एक आकार का स्प्राइट देखना चाहिए जो फूल की पंखुड़ी जैसा दिखता है।
-
-इस आकृति के साथ एक पैटर्न बनाने के लिए आप `my blocks`{:class="block3myblocks"} का उपयोग करेंगे। आपको [Nature Rover](https://projects.raspberrypi.org/hi-IN/projects/nature-rover/3){:target="_blank"} में अपने कोड को व्यवसित करने के लिए `my blocks`{:class="block3myblocks"} ka उपयोग करना याद होगा, और उसी कोड को [Puzzle Room](https://projects.raspberrypi.org/hi-IN/projects/puzzle-room/4){:target="_blank"} में दोहराना भी । `My blocks`{:class="block3myblocks"} का उपयोग क्रियाओं को एक अलग तरीके से पुन: उपयोग करने के लिए भी किया जा सकता है।
-
 --- task ---
 
-`My Blocks`{:class='block3myblocks'} पर जाएं और अपने ब्लॉक्स को नाम दें (हमने इसे `pattern:`{:class="block3myblocks"} नाम दिया है)। पहले इनपुट की पहचान करने के लिए एक लेबल के रूप में `repeat`{:class="block3myblocks"} जोड़ें या जिसे प्रोग्रामर **parameter** कहते हैं । फिर सही में **parameter** called `repeat`{:class="block3myblocks"} बनाने के लिए "Add an Input" पर क्लिक करें ।
+`My Blocks`{:class='block3myblocks'} पर जाएं और अपने ब्लॉक्स को नाम दें (हमने इसे `pattern:`{:class="block3myblocks"} नाम दिया है)। Click **add a label** and call it `repeat`{:class="block3myblocks"}. Then click **Add an Input - number or text** and create a **parameter** called `repeat`{:class="block3myblocks"}.
 
 
 ![एक 'my blocks' ब्लॉक का एनिमेशन और एक अतिरिक्त पैरामीटर जोड़ा जा रहा है।](images/add-parameter.gif)
@@ -35,8 +31,6 @@ define pattern: repeat (repeat)
 ```
 
 --- /task ---
-
-एक पैटर्न कैसे बनाया जाता है, इसे डिजाइन करने के लिए, पहला कदम है `define pattern`{:class='block3myblocks'}।
 
 --- task ---
 
@@ -53,7 +47,6 @@ repeat (repeat)
 
 --- /task ---
 
-अब आप `clone`{:class='block3control'} ब्लॉक का उपयोग एक ही ब्लॉक को कई बार प्रदर्शित करने के लिए करेंगे। सुनिश्चित करें कि आप स्प्राइट के आकार और स्थिति को बदलने के लिए कोड भी जोड़ते हैं, अन्यथा स्प्राइट का एक दूसरे के ऊपर ढेर लग जायेगा और आप उन्हें नहीं देख पाएंगे।
 
 --- task ---
 
@@ -64,28 +57,31 @@ repeat (repeat)
 ```blocks3
 define pattern: repeat (repeat)
 repeat (repeat)
-+ change size by (10) //तो आप क्लोन देख सकते हैं
-+ move (5) steps //तो आप क्लोन देख सकते हैं
++ change size by (10) //So you can see the clones
++ move (5) steps 
 + create clone of (myself v)
 ```
 
 --- /task ---
 
-**युक्ति:** `Defining`{:class='block3myblocks'} एक सामान्य पैटर्न की रूप रेखा बनता है । अब आप `my blocks`{:class="block3myblocks"} के साथ जो बना रहे हैं वह एक स्पाइरोग्राफ स्टैंसिल बनाने के समान है; यह उपकरण है और पैटर्न बाद में इसका उपयोग करके बनाया गया है।
-
 
 --- task ---
 
-`my blocks`{:class="block3myblocks"} के साथ एक पैटर्न बनाएं। `when flag clicked`{:class='block3events'} हो `pattern`{:class='block3myblocks'} से कई बार `repeat`{:class='block3myblocks'}।
+`when flag clicked`{:class='block3events'} हो `pattern`{:class='block3myblocks'} से कई बार `repeat`{:class='block3myblocks'}।
 
 ![shape स्प्राइट।](images/shape_sprite.png)
 ```blocks3
 when flag clicked
-show //आकार प्रदर्शित होता है
-set size to (50) % //बहुत बड़ा नहीं
-go to x: (0) y: (0) //बीच में प्रदर्शित
+show //Shape is displayed 
+set size to (50) % //Not too big
+go to x: (0) y: (0) //Displayed in the middle
 pattern: repeat (3) ::custom
 ```
+
+--- /task ---
+
+
+--- task ---
 
 **परिक्षण:** अपने प्रोग्राम को चलाने के लिए हरे झंडे पर क्लिक करके देखें कि आपका पैटर्न कैसा दिखता है।
 

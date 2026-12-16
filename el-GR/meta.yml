@@ -9,18 +9,26 @@ listed: true
 copyedit: true
 last_tested: "2021-03-26"
 steps:
-  - title: Θα φτιάξεις
-  - title: Κλωνοποίησε σχήματα για να φτιάξεις ένα μοτίβο
-  - title: Δημιούργησε ένα μάνταλα
+  - 
+    title: Θα φτιάξεις
+  - 
+    title: Κλωνοποίησε σχήματα για να φτιάξεις ένα μοτίβο
+  - 
+    title: Δημιούργησε ένα μάνταλα
     completion:
       - engaged
-  - title: Ρύθμισε το αντικείμενό σου
-  - title: Χρωματισμός Μάνταλα
-  - title: Δημιουργία επιπλέον μάνταλα
-  - title: Επίλεξε το μάνταλά σου
+  - 
+    title: Ρύθμισε το αντικείμενό σου
+  - 
+    title: Χρωματισμός Μάνταλα
+  - 
+    title: Δημιουργία επιπλέον μάνταλα
+  - 
+    title: Επίλεξε το μάνταλά σου
     completion:
       - internal
-  - title: Γρήγορο κουίζ
+  - 
+    title: Γρήγορο κουίζ
     knowledge_quiz:
       path: quiz1
       version: 1
@@ -28,4 +36,6 @@ steps:
       passing_score: 2
     completion:
       - external
-  - title: Αναβάθμισε το έργο σου
+  - 
+    title: Challenge
+    challenge: true

@@ -1,6 +1,6 @@
-## తర్వాత ఏంటి?
+## What can you do now?
 
-మీరు [Further Scratch](https://projects.raspberrypi.org/te-IN/pathways/further-scratch) పాత్‌వేని అనుసరిస్తుంటే, మీరు [Swarms, schools and flocks](https://projects.raspberrypi.org/te-IN/projects/swarms-schools-flocks) ప్రాజెక్ట్‌కి వెళ్లవచ్చు. ఈ ప్రాజెక్ట్‌లో, మీరు జంతువుల సమూహం యొక్క సిమ్యులేషన్ ను చేయడానికి క్లోన్‌లను ఉపయోగించే గేమ్‌ను తయారు చేస్తారు.
+Continue the [Further Scratch](https://projects.raspberrypi.org/en/pathways/further-scratch) pathway, with the [Swarms, schools, and flocks](https://projects.raspberrypi.org/en/projects/swarms-schools-flocks) project. ఈ ప్రాజెక్ట్‌లో, మీరు జంతువుల సమూహం యొక్క సిమ్యులేషన్ ను చేయడానికి క్లోన్‌లను ఉపయోగించే గేమ్‌ను తయారు చేస్తారు.
 
 --- print-only ---
 
@@ -16,4 +16,4 @@
 
 --- /no-print ---
 
-మీరు సరదాగా Scratch అన్వేషించాలనుకొంటే, అప్పుడు మీరు [ఈ ప్రాజెక్టులలో](https://projects.raspberrypi.org/te-IN/projects?software%5B%5D=scratch&curriculum%5B%5D=%201) ఏదైనా ప్రయత్నించండి.
+Or, try out any of [these Scratch projects](https://projects.raspberrypi.org/en/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).

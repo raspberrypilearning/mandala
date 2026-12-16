@@ -9,21 +9,19 @@
 </div>
 </div>
 
-Προς το παρόν, τα μάνταλα μοτίβα σου μπορεί να φαίνεται να αλλάζουν κάθε φορά, ανάλογα με τις τιμές των παραμέτρων που χρησιμοποιείς. Στη συνέχεια, θα δημιουργήσεις τη νέα `"εντολή μου"`{:class="block3myblocks"}, έτσι ώστε το αντικείμενο **μάνταλά** σου να ξεκινά πάντα στην ίδια κατάσταση.
-
 --- task ---
 
-Χρησιμοποίησε το μενού `Οι εντολές μου`{:class="block3myblocks"} για να δημιουργήσεις ένα νέο μπλοκ που ονομάζεται `ρύθμιση`{:class="block3myblocks"}. Η εντολή πρέπει να έχει τέσσερις παραμέτρους: `μέγεθος`{:class="block3myblocks"}, `φάντασμα`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, και `κίνηση`{:class="block3myblocks"}. Μην ανησυχείς, μπορείς να τις αλλάξεις ή να προσθέσεις περισσότερες αργότερα.
+Χρησιμοποίησε το μενού `Οι εντολές μου`{:class="block3myblocks"} για να δημιουργήσεις ένα νέο μπλοκ που ονομάζεται `ρύθμιση`{:class="block3myblocks"}.
+
+Η εντολή πρέπει να έχει τέσσερις παραμέτρους: `μέγεθος`{:class="block3myblocks"}, `φάντασμα`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, και `κίνηση`{:class="block3myblocks"}.
 
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define setup: μέγεθος (μέγεθος) φάντασμα (φάντασμα) y (y) μετακίνηση (μετακίνηση)
+define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-Όταν χρωματίσεις το μάνταλα στο επόμενο βήμα, το μπλοκ `φάντασμα`{:class="block3myblocks"} θα κάνει τα χρώματα διαφανή έτσι όταν τα σχήματα επικαλύπτονται, θα αποκτήσεις ένα εφέ ανάμιξης χρωμάτων.
 
 --- task ---
 
@@ -32,13 +30,13 @@ define setup: μέγεθος (μέγεθος) φάντασμα (φάντασμα
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define setup: μέγεθος (μέγεθος) φάντασμα (φάντασμα) y (y) μετακίνηση (move)
-+ set size to (μέγεθος) %
-+ set [φάντασμα v] effect to (φάντασμα)
+define setup: size (size) ghost (ghost) y (y) move (move)
++ set size to (size) %
++ set [ghost v] effect to (ghost)
 + go to x: (0) y: (0)
 + point in direction (90)
 + change y by (y)
-+ move (μετακίνηση) steps
++ move (move) steps
 ```
 
 --- /task ---
@@ -51,10 +49,10 @@ define setup: μέγεθος (μέγεθος) φάντασμα (φάντασμα
 
 ```blocks3
 when flag clicked
-+ setup: μέγεθος (60) φάντασμα (50) y (10) μετακίνηση (10) ::custom
-μοτίβο: επανάληψη (3) μέγεθος (10) μετακίνηση (5) στροφή (60) ::custom
-μοτίβο: επανάληψη (5) μέγεθος (10) μετακίνηση (45) στροφή (30) ::custom
-μοτίβο: επανάληψη (6) μέγεθος (10) μετακίνηση (90) στροφή (30) ::custom
++ setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 ```
 
 --- /task ---
@@ -74,10 +72,10 @@ when flag clicked
 ```blocks3
 when flag clicked
 + show
-setup: μέγεθος (60) φάντασμα (50) y (10) μετακίνηση (10) ::custom
-μοτίβο: επανάληψη (3) μέγεθος (10) μετακίνηση (5) στροφή (60) ::custom
-μοτίβο: επανάληψη (5) μέγεθος (10) μετακίνηση (45) στροφή (30) ::custom
-μοτίβο: επανάληψη (6) μέγεθος (10) μετακίνηση (90) στροφή (30) ::custom
+setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 + hide
 ```
 

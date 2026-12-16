@@ -9,11 +9,11 @@
 </div>
 </div>
 
-या क्षणी, तुम्ही वापरलेल्या पॅरामीटर्स व्हॅल्यूच्या आधारे तुमचे मंडल पॅटर्न प्रत्येक वेळी बदलतांना दिसू शकते. पुढे, तुम्ही नवीन `my blocks`{:class="block3myblocks"} तयार कराल, जेणेकरून तुमचा **mandala** स्प्राईट नेहमी त्यात अवस्थेत चालू होईल.
-
 --- task ---
 
-`My Blocks`{:class="block3myblocks"} मेनूचा नवीन ब्लॉक `setup`{:class="block3myblocks"} चा वापर करा. ब्लॉकला चार पॅरामीटर्स आहेत: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, आणि `move`{:class="block3myblocks"}. काळजी करू नका, तुम्ही ते बदलू शकता किंवा नंतर आणखी जोडू शकता.
+`My Blocks`{:class="block3myblocks"} मेनूचा नवीन ब्लॉक `setup`{:class="block3myblocks"} चा वापर करा.
+
+ब्लॉकला चार पॅरामीटर्स आहेत: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, आणि `move`{:class="block3myblocks"}.
 
 ![shape स्प्राईट.](images/shape_sprite.png)
 
@@ -22,8 +22,6 @@ define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-जेव्हा तुम्ही पुढील टप्प्यात रंगीत मंडल तयार करता तेव्हा, `ghost`{:class="block3myblocks"} ब्लॉक रंग पारदर्शक करेल त्यामुळे आकार एकमेकांवर आल्यावर, तुम्हाला कलर मिक्सींग इफेक्ट मिळतील.
 
 --- task ---
 

@@ -2,7 +2,7 @@
 --- question ---
 
 ---
-legend: Vraag 2 van 2
+legend: Question 2 of 2
 ---
 
 In je project heb je de toevoeging + operator gebruikt om uiterlijken te veranderen, afhankelijk van een 'Mijn blokken'{:class='block3myblocks'} invoer.

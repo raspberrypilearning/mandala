@@ -13,21 +13,31 @@
 
 Κάνε δεξί κλικ στο μπλοκ `ορισμός μοτίβου`{:class="block3myblocks"} και επίλεξε **Επεξεργασία** για να προσθέσεις περισσότερες παραμέτρους.
 
+--- /task ---
+
+--- task ---
+
+Start by adding a `size`{:class="block3myblocks"} text label and a `size`{:class="block3myblocks"} input. Then, add a  `move`{:class="block3myblocks"} label and input.
+
 ![Κινούμενη εικόνα που δείχνει την επεξεργασία των 'εντολών μου' για να προσθέσεις επιπλέον παραμέτρους.](images/edit-parameter.gif)
 
-Μπορείς να ξεκινήσεις προσθέτοντας μια ετικέτα κειμένου `μέγεθος`{:class="block3myblocks"} και μία είσοδο `μέγεθος`{:class="block3myblocks"}. Στη συνέχεια, πρόσθεσε μια ετικέτα  `μετακίνηση`{:class="block3myblocks"} και μια είσοδο, και χρησιμοποίησε αυτές τις παραμέτρους στα παρακάτω μπλοκ.
+--- /task ---
+
+--- task ---
+
+Add the following blocks to your script:
 
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define μοτίβο: επανάληψη (επανάληψη) μέγεθος (μέγεθος) μετακίνηση (μετακίνηση)
-επανάληψη (επανάληψη)
-change size by (μέγεθος)
-move (μετακίνηση) steps
+define pattern: repeat (repeat) size (size) move (move)
+repeat (repeat)
+change size by (size)
+move (move) steps
 create clone of (myself v)
 
 when flag clicked
-μοτίβο: επανάληψη (3) μέγεθος (10) μετακίνηση (5)
+pattern: repeat (3) size (10) move (5)
 ```
 
 --- /task ---
@@ -38,73 +48,65 @@ when flag clicked
 
 --- /task ---
 
-Για να κάνεις το μοτίβο σου κυκλικό και να μοιάζουν περισσότερο με ένα μάνταλα, πρόσθεσε ακόμη μια είσοδο.
-
 --- task ---
 
 Πρόσθεσε ακόμη μία είσοδο που ονομάζεται `στροφή`{:class="block3myblocks"}. Στη συνέχεια, καθώς μετακινείς τον κλώνο σου, μπορείς να τον στρέψεις.
 
-![Το αντικείμενο σχήματος.](images/shape_sprite.png)
+--- /task ---
+
+--- task ---
+
+Add the new input to your code:
 
 ```blocks3
-define μοτίβο: επανάληψη (επανάληψη) μέγεθος (μέγεθος) μετακίνηση (μετακίνηση) στροφή (στροφή)
-repeat (επανάληψη)
-change size by (μέγεθος)
-move (μετακίνηση) steps
+define pattern: repeat (repeat) size (size) move (move) turn (turn)
+repeat (repeat)
+change size by (size)
+move (move) steps
 create clone of (myself v)
-+ change size by ([0] - (μέγεθος))
-+ move ([0] - (μετακίνηση)) steps
-+ turn right (στροφή) degrees
-+ move (μετακίνηση) steps
++ change size by ([0] - (size))
++ move ([0] - (move)) steps
++ turn right (turn) degrees
++ move (move) steps
 + create clone of (myself v)
-+ move ([0] - (μετακίνηση)) steps
-+ turn right (στροφή) degrees
++ move ([0] - (move)) steps
++ turn right (turn) degrees
 end
 ```
 
 --- /task ---
 
-Τα Μάνταλα είναι συχνά σύνθετα - μπορούν να έχουν πολλές διαφορετικές σειρές που ακολουθούν παρόμοια μοτίβα. Μπορείς να δημιουργήσεις ένα βασικό μοτίβο για τις υπόλοιπες σειρές μάνταλα για να χτίσεις επάνω τους.
-
 --- task ---
 
 Δοκίμασε να παίξεις με διαφορετικούς αριθμούς στο `μοτίβο`{:class="block3myblocks"}. Μπορείς να επαναφέρεις τη θέση και το μέγεθος του αντικειμένου σου οποιαδήποτε στιγμή θέλεις.
 
-![Εικόνα του πλαισίου ιδιοτήτων των αντικειμένων με το μέγεθος, συντεταγμένη x και συντεταγμένη y όλες μηδενικές.](images/reset-attributes.png)
+![The sprite properties show size 100%, x 0 and y 0.](images/reset-attributes.png)
 
 ```blocks3
 when flag clicked
-μοτίβο επανάληψη (3) μέγεθος (0) μετακίνηση (0) στροφή (60) ::custom
+pattern repeat (3) size (0) move (0) turn (60) ::custom
 ```
 
 --- /task ---
-
-
-Τώρα που έχεις ένα βασικό μοτίβο, μπορείς να χρησιμοποιήσεις το `μοτίβο`{:class="block3myblocks"} σου αρκετές φορές για να δημιουργήσεις ένα επαναλαμβανόμενο μοτίβο ή τις 'γραμμές' του μάνταλα. Χρησιμοποιώντας τον ίδιο κώδικα ξανά και ξανά, δημιουργείς ένα πρόγραμμα που έχει **βελτιστοποιηθεί**.
-
-<p style="border-left: solid; border-width:10px; border-color: #0faeb0; background-color: aliceblue; padding: 10px;">
-<span style="color: #0faeb0">**Βελτιστοποίηση**</span> σημαίνει να κάνεις τα πράγματα με τον πιο αποτελεσματικό τρόπο. Δες το παρακάτω διάγραμμα. Μπορείς να φτάσεις από Α σε Ε ακολουθώντας τη διαδρομή A-->B-->C-->D-->E. Μια βελτιστοποίηση θα ήταν να ακολουθήσει τη διαδρομή A-->D-->E, το οποίο περιέχει λιγότερα βήματα και μικρότερη απόσταση.
-<img src="images/map.png">
-</p>
 
 --- task ---
 
 Κάτω από το μπλοκ σου `όταν γίνει κλικ στην σημαία`{:class="block3events"}, πρόσθεσε μερικές ακόμα **κλήσεις** στο `μοτίβο`{:class="block3myblocks"}.
 
-![Το αντικείμενο σχήματος.](images/shape_sprite.png)
-
 ```blocks3
 when flag clicked
-μοτίβο επανάληψη (3) μέγεθος (0) μετακίνηση (0) στροφή (60) ::custom
-μοτίβο επανάληψη (6) μέγεθος (10) μετακίνηση (45) στροφή (30) ::custom
-μοτίβο επανάληψη (6) μέγεθος (10) μετακίνηση (90) στροφή (30) ::custom
+pattern repeat (3) size (0) move (0) turn (60) ::custom
+pattern repeat (6) size (10) move (45) turn (30) ::custom
+pattern repeat (6) size (10) move (90) turn (30) ::custom
 ```
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**Δοκιμή:** Κάνε κλικ στην πράσινη σημαία και δες το μοτίβο που δημιουργείται. Μπορείς να αλλάξεις τους αριθμούς για να πειραματιστείς με μοτίβα που θέλεις, ή ακόμα και να προσθέσεις περισσότερες κλήσεις στο `μοτίβο`{:class="block3myblocks"} σου.
+Click the green flag to see your mandala. Try different numbers in your `pattern`{:class="block3myblocks"} calls to change its shape.
 
 --- /task ---
 
