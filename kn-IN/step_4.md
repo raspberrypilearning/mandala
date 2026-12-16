@@ -9,11 +9,11 @@
 </div>
 </div>
 
-ಈ ಸಮಯದಲ್ಲಿ, ನೀವು ಉಪಯೋಗಿಸುವ ಪ್ಯಾರಾಮೀಟರ್‌ ಮೌಲ್ಯಗಳನ್ನು ಆಧರಿಸಿ, ನಿಮ್ಮ ಮಂಡಲದ ವಿನ್ಯಾಸಗಳು ಪ್ರತಿಬಾರಿ ಬದಲಾಗುತ್ತಿರುವಂತೆ ಕಾಣಬಹುದು. ನಂತರ, ನೀವು ಹೊಸ `my blocks`{:class="block3myblocks"} ರಚಿಸುತ್ತೀರಿ, ಅದರಿಂದ ನಿಮ್ಮ **mandala** ಸ್ಪ್ರೈಟ್‌ ಯಾವಾಗಲೂ ಒಂದೇ ಸ್ಥಿತಿಯಲ್ಲಿ ಶುರುವಾಗುತ್ತದೆ.
-
 --- task ---
 
-`setup`{:class="block3myblocks"} ಎನ್ನುವ ಹೊಸ ಬ್ಲಾಕ್‌ನ್ನು ರಚಿಸಲು `My Blocks`{:class="block3myblocks"} ಮೆನುವನ್ನು ಉಪಯೋಗಿಸಿ. ಬ್ಲಾಕ್‌ ನಾಲ್ಕು ಪ್ಯಾರಾಮೀಟರ್‌ಗಳನ್ನು ಹೊಂದಿರಬೇಕು: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, ಮತ್ತು `move`{:class="block3myblocks"}. ಚಿಂತಿಸಬೇಡಿ, ನೀವು ಆಮೇಲೆ ಇವುಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು ಅಥವಾ ಇನ್ನಷ್ಟು ಸೇರಿಸಬಹುದು.
+`setup`{:class="block3myblocks"} ಎನ್ನುವ ಹೊಸ ಬ್ಲಾಕ್‌ನ್ನು ರಚಿಸಲು `My Blocks`{:class="block3myblocks"} ಮೆನುವನ್ನು ಉಪಯೋಗಿಸಿ.
+
+ಬ್ಲಾಕ್‌ ನಾಲ್ಕು ಪ್ಯಾರಾಮೀಟರ್‌ಗಳನ್ನು ಹೊಂದಿರಬೇಕು: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, ಮತ್ತು `move`{:class="block3myblocks"}.
 
 ![ಆಕಾರ ಸ್ಪ್ರೈಟ್.](images/shape_sprite.png)
 
@@ -22,8 +22,6 @@ define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-ಮುಂದಿನ ಹಂತದಲ್ಲಿ ನೀವು ಮಂಡಲವನ್ನುವರ್ಣಮಯವಾಗಿಸಿದಾಗ, `ghost`{:class="block3myblocks"} ಬ್ಲಾಕ್‌ ಬಣ್ಣಗಳನ್ನು ಪಾರದರ್ಶಕವಾಗಿಸುತ್ತದೆ ಅದರಿಂದ ಆಕಾರಗಳೂ ಒಂದರ ಮೇಲೆ ಒಂದು ವ್ಯಾಪಿಸಿದಾಗ, ನಿಮಗೆ ಬಣ್ಣಗಳ ಮಿಶ್ರಣದ ಪರಿಣಾಮ ಸಿಗುತ್ತದೆ.
 
 --- task ---
 

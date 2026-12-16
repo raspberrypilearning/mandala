@@ -9,17 +9,17 @@ Amuse-toi bien !
 --- question ---
 
 ---
-legend: Question 1 sur 2
+legend: Question 1 of 2
 ---
 
 Dans ton projet, tu as utilisé des clones pour créer des motifs. Regarde la définition suivante de `Mes Blocs`{:class='block3myblocks'} :
 
 ```blocks3
-define motif (répéter) (taille) (déplacer) (tourner)
-repeat (répéter)
-change size by (taille)
-move (déplacer) steps
-turn cw (tourner) degrees
+define pattern (repeat) (size) (move) (turn)
+repeat (repeat)
+change size by (size)
+move (move) steps
+turn cw (turn) degrees
 create clone of (myself v)
 ```
 
@@ -32,7 +32,7 @@ Lequel des appels suivants créerait le motif ci-dessus ?
 - ( )
 ```blocks3
 when flag clicked
-motif (3) (10) (0) (90)::custom
+pattern (3) (10) (0) (90)::custom
 ```
   --- feedback ---
 
@@ -44,7 +44,7 @@ Cela ne créerait que trois clones, et il y en a quatre dans l'image.
 
 ```blocks3
 when flag clicked
-motif (4) (10) (100) (90)::custom
+pattern (4) (10) (100) (90)::custom
 ```
 
   --- feedback ---
@@ -57,7 +57,7 @@ Cela ferait bouger le clone de `100` pas, mais tous les clones dans l'image ont 
 
 ```blocks3
 when flag clicked
-motif (4) (10) (0) (90)::custom
+pattern (4) (10) (0) (90)::custom
 ```
 
   --- feedback ---
@@ -70,7 +70,7 @@ Oui, ce code crée 4 pétales dont la taille augmente de 10. Chaque pétale a to
 
 ```blocks3
 when flag clicked
-motif (4) (10) (0) (360)::custom
+pattern (4) (10) (0) (360)::custom
 ```
 
   --- feedback ---

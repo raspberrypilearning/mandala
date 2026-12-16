@@ -9,21 +9,19 @@ Stel je sprite in om je mandala te resetten.
 </div>
 </div>
 
-Op dit moment lijken je mandala-patronen elke keer te veranderen, afhankelijk van de parameterwaarden die je gebruikt. Vervolgens maak je nieuwe `mijn blokken`{:class="block3myblocks"}, zodat je **mandala** sprite altijd op dezelfde manier begint.
-
 --- task ---
 
-Gebruik het menu `Mijn blokken`{:class="block3myblocks"} om een nieuw blok te maken met de naam `instellen`{:class="block3myblocks"}. Het blok zou vier parameters moeten hebben: `grootte`{:class="block3myblocks"}, `transparant`{:class="block3myblocks"}, `y`{:class="block3myblocks"} en `beweeg`{:class="block3myblocks"}. Maak je geen zorgen, je kunt deze wijzigen of later meer toevoegen.
+Gebruik het menu `Mijn blokken`{:class="block3myblocks"} om een nieuw blok te maken met de naam `instellen`{:class="block3myblocks"}.
+
+Het blok zou vier parameters moeten hebben: `grootte`{:class="block3myblocks"}, `transparant`{:class="block3myblocks"}, `y`{:class="block3myblocks"} en `beweeg`{:class="block3myblocks"}.
 
 ![De vorm sprite.](images/shape_sprite.png)
 
 ```blocks3
-define instellen: grootte (grootte) transparant (transparant) y (y) beweeg (beweeg)
+define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-Wanneer je de mandala in de volgende stap kleurrijk maakt, zal het `transparant`{:class="block3myblocks"} blok de kleuren transparant maken, dus wanneer de vormen elkaar overlappen, krijg je een kleurmengeffect.
 
 --- task ---
 
@@ -32,13 +30,13 @@ Voeg nu een paar blokken toe om het uiterlijk en de positie van je sprite in te 
 ![De vorm sprite.](images/shape_sprite.png)
 
 ```blocks3
-define instellen: grootte (grootte) transparant (transparant) y (y) beweeg (beweeg)
-+ set size to (grootte) %
-+ set [ghost v] effect to (transparant)
+define setup: size (size) ghost (ghost) y (y) move (move)
++ set size to (size) %
++ set [ghost v] effect to (ghost)
 + go to x: (0) y: (0)
 + point in direction (90)
 + change y by (y)
-+ move (beweeg) steps
++ move (move) steps
 ```
 
 --- /task ---
@@ -51,17 +49,17 @@ Op dit moment wordt je `mijn blokken`{:class="block3myblocks"} niet gebruikt, du
 
 ```blocks3
 when flag clicked
-+ instellen: grootte (60) transparant (50) y (10) beweeg (10) ::custom
-patroon: herhaal (3) grootte (10) beweeg (5) draai (60) ::custom
-patroon: herhaal (5) grootte (10) beweeg (45) draai (30) ::custom
-patroon: herhaal (6) grootte (10) beweeg (90) draai (30) ::custom
++ setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 ```
 
 --- /task ---
 
 --- task ---
 
-**Test** je code door op de vlag te klikken en het patroon te bekijken dat is getekend. Wijzig vervolgens de waarden van de parameters totdat je een patroon hebt dat je leuk vindt.
+**Test** je code door op de vlag te klikken en het patroon te bekijken dat is getekend. Wijzig vervolgens de waarden van de parameters totdat je een patroon hebt dat je leuk vind.
 
 --- /task ---
 
@@ -74,10 +72,10 @@ De sprite (niet de klonen) is nog steeds zichtbaar; hij kan aan het einde verbor
 ```blocks3
 when flag clicked
 + show
-instellen: grootte (60) transparant (50) y (10) beweeg (10) ::custom
-patroon: herhaal (3) grootte (10) beweeg (5) draai (60) ::custom
-patroon: herhaal (5) grootte (10) beweeg (45) draai (30) ::custom
-patroon: herhaal (6) grootte (10) beweeg (90) draai (30) ::custom
+setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 + hide
 ```
 

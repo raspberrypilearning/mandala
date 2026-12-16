@@ -1,0 +1,15 @@
+padrão: repetir
+
+repetir
+
+tamanho
+
+movimento
+
+giro
+
+fantasma
+
+posição y
+
+O que lhe parece mais tranquilo hoje? (1) formas abstratas (2) a terra (3) borboletas (4) amor

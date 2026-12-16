@@ -1,18 +1,35 @@
-## మీ ప్రాజెక్ట్‌ను అప్‌గ్రేడ్ చేయండి
+## Challenge
 
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex-basis: 200px; flex-grow: 1; margin-right: 15px;">
-మీ mandala లను కాలిడోస్కోప్ లాగా కదిలేలా చేయండి.
+Can you complete these challenges?
 </div>
 </div>
 
-కీని నొక్కినప్పుడు లేదా కొంత అదనపు సడలింపు కోసం sprite పై క్లిక్ చేసినప్పుడు మీ క్లోన్‌లు కదలడానికి మీరు కొన్ని బ్లాక్‌లను జోడించవచ్చు. బహుశా కొంత వినసొంపైన సంగీతం కూడా ప్లే చేయచ్చు.
+--- task ---
 
-![కదిలే క్లోన్‌లతో యానిమేటెడ్ mandala.](images/step_9.gif)
+Have your clones move around when a key is pressed or when a sprite is clicked on for some extra relaxation.
+
+![Animated mandala with moving clones.](images/step_9.gif)
+
+--- /task ---
+
+--- task ---
+
+Have some gentle music play when your clones begin to move.
+
+--- /task ---
+
+--- task ---
+
+Create your own new costume with the paint tool.
+
+--- /task ---
+
 
 --- collapse ---
 ---
-title: పూర్తయిన ప్రాజెక్ట్
+title: Completed project
 ---
 
 మీరు [పూర్తయిన ప్రాజెక్ట్‌ను ఇక్కడ](https://scratch.mit.edu/projects/536953224/){:target="_blank"} వీక్షించవచ్చు.

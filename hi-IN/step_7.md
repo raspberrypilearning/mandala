@@ -5,21 +5,15 @@
 हर कोई अलग है। अपने मंडला कार्यक्रम का उपयोग करने वाले व्यक्ति को इस आधार पर विकल्प दें कि उन्हें सबसे शांतिपूर्ण क्या लगता है।
 </div>
 <div>
-![](images/step_6.gif){:width="300px"}
+![Choosing 3 draws a butterfly mandala.](images/mandala_demo.gif){:width="300px"}
 </div>
 </div>
 
-अब आपके पास कम से कम दो अलग-अलग मंडला होने चाहिए। आप स्टार्ट मेनू बनाने के लिए `ask`{:class="block3sensing"} ब्लॉक का उपयोग कर सकते हैं, जो ताकि जो भी आपके मंडला प्रोग्राम का उपयोग करता है उसे विकल्प मिलता है ।
-
-<p style="border-left: solid; border-width:10px; border-color: #0faeb0; background-color: aliceblue; padding: 10px;">
-<span style="color: #0faeb0">**स्टार्ट मेनू**</span> अक्सर गेम और ऐप्स में पाया जाता है। वे गेम खेलने वाले या ऐप का उपयोग करने वाले व्यक्ति को कई विकल्पों में से चुनने देते हैं, उदाहरण के लिए, वे कौन सा चरित्र खेलना चाहते हैं, या वे कौन सी सेटिंग्स चाहते हैं।
-</p>
-
-वह प्रश्न बनाएं जो आप अपने स्टार्ट मेनू में पूछेंगे।
+## Step 1
 
 --- task ---
 
-एक `ask and wait`{:class="block3sensing"} ब्लॉक `when flag clicked`{:class="block3events"} के नीचे जोड़ें और नीचे दिए गए उदाहरण की तरह अपने प्रश्न के लिए टेक्स्ट चुनें।
+Ask the player to choose a shape when the green flag is clicked. Number the choices in the same order as your white costumes. Use the `answer`{:class="block3sensing"} to choose the costume for the pattern.
 
 ![shape स्प्राइट।](images/shape_sprite.png)
 
@@ -27,6 +21,7 @@
 when flag clicked
 + hide
 + ask [What feels most peaceful to you today? (1) abstract shapes (2) the earth (3) butterflies (4) love] and wait
++ switch costume to (answer)
 show
 setup: size (60) ghost (50) y (10) move (10) ::custom
 pattern: repeat (3) size (10) move (5) turn (60) ::custom
@@ -37,36 +32,27 @@ hide
 
 --- /task ---
 
-`ask and wait`{:class="block3sensing"} का उपयोग करने से पहले स्प्राइट को छिपाने का कारण यह है कि प्रश्न स्प्राइट से भाषण बुलबुले के बजाय मंच के निचले भाग में दिखाई देता है।
-
-![मंच के नीचे एक बॉक्स में पूछे जा रहे प्रश्न की छवि।](images/question.png)
-
-सही मंडला दिखाने के लिए उत्तर को सही स्प्राइट से मिलाएं।
+## Step 2
 
 --- task ---
 
-`ask and wait`{:class="block3sensing"} ब्लॉक के नीचे वाले `answer`{:class="block3sensing"} ब्लॉक में एक `switch costume to`{:class="block3looks"} ब्लॉक जोड़ें।
-
-![shape स्प्राइट।](images/shape_sprite.png)
+Make each clicked clone switch to the coloured version of the player's shape. Add the number of white costumes to the `answer`{:class="block3sensing"}. The example has four white costumes, so butterfly number 3 has its coloured partner at number 7.
 
 ```blocks3
-when flag clicked
-hide
-ask [What feels most peaceful to you today? (1) abstract shapes (2) the earth (3) butterflies (4) love] and wait
-+ switch costume to (answer)
-show
-setup: (60) (50) (10) (10) ::custom
-pattern: (3) (10) (5) (60) ::custom
-pattern: (5) (10) (45) (30) ::custom
-pattern: (6) (10) (90) (30) ::custom
-hide
+when this sprite clicked
++ switch costume to ((answer) + (4))
+change [color v] effect by (25)
 ```
 
 --- /task ---
 
+## Now run your code
+
 --- task ---
 
-**परिक्षण**: झंडे पर क्लिक करके और एक परिक्षण चुनकर अपने मंडला प्रोजेक्ट को आज़माएँ।
+Click the green flag and enter a number from your question. Click a shape to colour it. Try again with a different number to see another mandala.
+
+![A heart mandala after the player has clicked several hearts to colour them.](images/coloured_mandala.png)
 
 --- /task ---
 

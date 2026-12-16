@@ -9,11 +9,9 @@ Crée un autre mandala facilement en utilisant tes blocs de code optimisés.
 </div>
 </div>
 
-Tu as deux costumes que tu utilises pour créer ton mandala coloré. Ajoute d'autres costumes pour personnaliser encore plus ton mandala.
-
 --- task ---
 
-**Choisir :** Ajouter un autre costume. Ici, le costume **Terre** a été choisi.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Le costume "Terre" de la bibliothèque Scratch.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@ Répète ce processus plusieurs fois avec différents costumes vectoriels, pour 
 
 --- /task ---
 
-Pour être sûr de pouvoir colorier tes mandalas personnalisés, réorganise à nouveau tes costumes et vérifie que le costume se place sur le bon numéro.
-
 --- task ---
 
 Réorganise tes costumes, de sorte que tous ceux qui sont remplis de blanc soient en haut, et que ceux qui sont remplis de couleurs soient plus bas, mais toujours dans le même ordre.
@@ -57,19 +53,25 @@ Réorganise tes costumes, de sorte que tous ceux qui sont remplis de blanc soien
 
 --- /task ---
 
-N'oublie pas de changer le costume du mandala pour que tu puisses colorier tes nouveaux mandalas. Dans l'exemple du projet, il y a quatre mandalas, nous avons donc changé le numéro du costume de « 1 » à « 4 »
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![Le sprite "Forme".](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**Test :** Passe à l'un de tes nouveaux costumes et clique sur le drapeau vert pour voir le motif qui est généré.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 
