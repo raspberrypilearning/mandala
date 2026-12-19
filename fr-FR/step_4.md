@@ -9,21 +9,19 @@ Configure ton sprite pour réinitialiser ton mandala.
 </div>
 </div>
 
-Pour l'instant, tes motifs de mandala peuvent sembler changer à chaque fois, selon les valeurs de paramètres que tu utilises. Ensuite, tu vas créer un nouveau `Mes Blocs`{:class="block3myblocks"}, afin que ton sprite **mandala** commence toujours dans le même état.
-
 --- task ---
 
-Utilise le menu `Mes Blocs`{:class="block3myblocks"} pour créer un nouveau bloc appelé `configuration`{:class="block3myblocks"}. Le bloc doit avoir quatre paramètres : `taille`{:class="block3myblocks"},`fantôme`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, et `déplacer`{:class="block3myblocks"}. Ne t'inquiète pas, tu peux les modifier ou les ajouter plus tard.
+Utilise le menu `Mes Blocs`{:class="block3myblocks"} pour créer un nouveau bloc appelé `configuration`{:class="block3myblocks"}.
+
+Le bloc doit avoir quatre paramètres : `taille`{:class="block3myblocks"},`fantôme`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, et `déplacer`{:class="block3myblocks"}.
 
 ![Le sprite "Forme".](images/shape_sprite.png)
 
 ```blocks3
-define configuration : taille (taille) fantôme (fantôme) y (y) déplacer (déplacer)
+define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-Lorsque tu rendras le mandala coloré à l'étape suivante, le bloc `fantôme`{:class="block3myblocks"} rendra les couleurs transparentes de sorte que lorsque les formes se chevaucheront, tu obtiendras un effet de mélange de couleurs.
 
 --- task ---
 
@@ -32,13 +30,13 @@ Ajoute maintenant quelques blocs pour définir l'apparence et la position de ton
 ![Le sprite "Forme".](images/shape_sprite.png)
 
 ```blocks3
-define configuration : taille (taille) fantôme (fantôme) y (y) déplacer (déplacer)
-+ set size to (taille) %
-+ set [ghost v] effect to (fantôme)
+define setup: size (size) ghost (ghost) y (y) move (move)
++ set size to (size) %
++ set [ghost v] effect to (ghost)
 + go to x: (0) y: (0)
 + point in direction (90)
 + change y by (y)
-+ move (déplacer) steps
++ move (move) steps
 ```
 
 --- /task ---
@@ -51,10 +49,10 @@ Pour le moment, tes `Mes Blocs`{:class="block3myblocks"} n'ont pas été utilis�
 
 ```blocks3
 when flag clicked
-+ configuration : taille (60) fantôme (50) y (10) déplacer (10) ::custom
-motif : répéter (3) taille (10) déplacer (5) tourner (60) ::custom
-motif : répéter (5) taille (10) déplacer (45) tourner (30) ::custom
-motif : répéter (6) taille (10) déplacer (90) tourner (30) ::custom
++ setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 ```
 
 --- /task ---
@@ -74,10 +72,10 @@ Le sprite (pas ses clones) est toujours visible ; il peut être caché à la fi
 ```blocks3
 when flag clicked
 + show
-configuration : taille (60) fantôme (50) y (10) déplacer (10) ::custom
-motif : répéter (3) taille (10) déplacer (5) tourner (60) ::custom
-motif : répéter (5) taille (10) déplacer (45) tourner (30) ::custom
-motif : répéter (6) taille (10) déplacer (90) tourner (30) ::custom
+setup: size (60) ghost (50) y (10) move (10) ::custom
+pattern: repeat (3) size (10) move (5) turn (60) ::custom
+pattern: repeat (5) size (10) move (45) turn (30) ::custom
+pattern: repeat (6) size (10) move (90) turn (30) ::custom
 + hide
 ```
 

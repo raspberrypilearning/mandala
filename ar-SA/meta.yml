@@ -1,0 +1,41 @@
+---
+title: ماندالا.
+hero_image: images/banner.png
+description: جعل الماندالا التي تم إنشاؤها بالحاسوب في سكراتش
+meta_title: مشاريع البرمجة باستخدام منصة سكراتش للأطفال والمراهقين
+meta_description: تعلم البرمجة في سكراتش باستخدام مشاريع الترميز الخاصة بمؤسسة Raspberry Pi Foundation للأطفال والمراهقين. أنشئ رسومًا متحركة وألعابًا وتطبيقات من سكراتش والمزيد.
+version: 4
+listed: true
+copyedit: true
+last_tested: "2021-03-26"
+steps:
+  - 
+    title: سوف تصنع
+  - 
+    title: استنسخ الأشكال لعمل نمط
+  - 
+    title: اصنع ماندالا
+    completion:
+      - engaged
+  - 
+    title: جهز كائنك
+  - 
+    title: تلوين ماندالا
+  - 
+    title: أنشئ ماندالا أخرى.
+  - 
+    title: اختر الماندالا الخاصة بك
+    completion:
+      - internal
+  - 
+    title: اختبار سريع
+    knowledge_quiz:
+      path: quiz1
+      version: 1
+      questions: 2
+      passing_score: 2
+    completion:
+      - external
+  - 
+    title: Challenge
+    challenge: true

@@ -11,19 +11,15 @@
 
 --- task ---
 
-Άνοιξε το [αρχικό έργο Scratch](https://scratch.mit.edu/projects/936668494/){:target="_blank"}. Το Scratch θα ανοίξει σε νέα καρτέλα του φυλλομετρητή.
+Άνοιξε το [αρχικό έργο Scratch](https://scratch.mit.edu/projects/540476254/){:target="_blank"}. Το Scratch θα ανοίξει σε νέα καρτέλα του φυλλομετρητή.
 
-Αν εργάζεσαι εκτός σύνδεσης, μπορείς να κάνεις λήψη του [αρχικού έργου](https://scratch.mit.edu/projects/936668494/){:target="_blank"}.
+Αν εργάζεσαι εκτός σύνδεσης, μπορείς να κάνεις λήψη του [αρχικού έργου](https://scratch.mit.edu/projects/540476254/){:target="_blank"}.
 
 --- /task ---
 
-Θα δεις ένα αντικείμενο σχήματος που μοιάζει με πέταλο λουλουδιών.
-
-Θα χρησιμοποιήσεις την κατηγορία `Οι εντολές μου`{:class="block3myblocks"} για να δημιουργήσεις ένα μοτίβο με αυτό το σχήμα. Μπορεί να θυμάσαι ότι δημιούργησες την κατηγορία `οι εντολές μου`{:class="block3myblocks"} για να οργανώσεις τον κώδικά σου στο [Nature Rover](https://projects.raspberrypi.org/el-GR/projects/nature-rover/3){:target="_blank"}, και για να επαναλάβεις τον ίδιο κώδικα στο [Δωμάτιο Παζλ](https://projects.raspberrypi.org/el-GR/projects/puzzle-room/4){:target="_blank"}. `Οι εντολές μου`{:class="block3myblocks"} μπορούν επίσης να χρησιμοποιηθούν για την επαναχρησιμοποίηση ενεργειών με διαφορετικό τρόπο.
-
 --- task ---
 
-Μετακινήσου στην κατηγορία `Οι εντολές μου`{:class='block3myblocks'} και ονόμασε την εντολή σου (την ονομάσαμε `μοτίβο:`{:class="block3myblocks"}). Πρόσθεσε `επανάληψη`{:class="block3myblocks"} ως ετικέτα για να αναγνωρίσεις την πρώτη είσοδο ή αυτό που ένας προγραμματιστής αποκαλεί **παράμετρο**. Στη συνέχεια, κάνε κλικ στο "Προσθήκη εισόδου" για να δημιουργήσεις πραγματικά την **παράμετρο** που ονομάζεται `επανάληψη`{:class="block3myblocks"}.
+Μετακινήσου στην κατηγορία `Οι εντολές μου`{:class='block3myblocks'} και ονόμασε την εντολή σου (την ονομάσαμε `μοτίβο:`{:class="block3myblocks"}). Click **add a label** and call it `repeat`{:class="block3myblocks"}. Then click **Add an Input - number or text** and create a **parameter** called `repeat`{:class="block3myblocks"}.
 
 
 ![Κινούμενη απεικόνιση μίας εντολής από τις 'εντολές μου' και μια παράμετρο που προστίθεται.](images/add-parameter.gif)
@@ -31,12 +27,10 @@
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define μοτίβο: επανάληψη (επανάληψη)
+define pattern: repeat (repeat)
 ```
 
 --- /task ---
-
-Για να σχεδιάσεις πώς γίνεται ένα μοτίβο, το πρώτο βήμα είναι να `ορίσεις μοτίβο`{:class='block3myblocks'}.
 
 --- task ---
 
@@ -47,13 +41,12 @@ define μοτίβο: επανάληψη (επανάληψη)
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define μοτίβο: επανάληψη (επανάληψη)
-repeat (επανάληψη)
+define pattern: repeat (repeat)
+repeat (repeat)
 ```
 
 --- /task ---
 
-Τώρα θα χρησιμοποιήσεις τα μπλοκ `κλώνος`{:class='block3control'} για να εμφανίσεις το ίδιο μπλοκ αρκετές φορές. Σιγουρέψου επίσης ότι προσθέτεις κώδικα για να αλλάξεις το μέγεθος και τη θέση του αντικειμένου, αλλιώς τα αντικείμενα θα στοιβάζονται πάνω στο άλλο και δεν θα μπορείς να τα δεις.
 
 --- task ---
 
@@ -62,30 +55,33 @@ repeat (επανάληψη)
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
-define μοτίβο: επανάληψη (επανάληψη)
-repeat (επανάληψη)
-+ change size by (10) //Έτσι μπορείς να δεις τους κλώνους
-+ move (5) steps //Έτσι μπορείς να δεις τους κλώνους
+define pattern: repeat (repeat)
+repeat (repeat)
++ change size by (10) //So you can see the clones
++ move (5) steps 
 + create clone of (myself v)
 ```
 
 --- /task ---
 
-**Συμβουλή:** Ο `ορισμός`{:class='block3myblocks'} δημιουργεί ένα γενικό περίγραμμα μοτίβου. Αυτό που δημιουργείς τώρα με `τις εντολές μου`{:class="block3myblocks"} είναι παρόμοιο με τη δημιουργία ενός σπιρογράφου μεμβράνης πολυγράφου, είναι το εργαλείο και το μοτίβο δημιουργείται αργότερα με τη χρήση του.
-
 
 --- task ---
 
-Δημιούργησε ένα μοτίβο με τις `εντολές μου`{:class="block3myblocks"}. Κάνε το `μοτίβο`{:class='block3myblocks'} να `επαναληφθεί`{:class='block3myblocks'} αρκετές φορές `όταν πατηθεί η πράσινη σημαία`{:class='block3events'}.
+Κάνε το `μοτίβο`{:class='block3myblocks'} να `επαναληφθεί`{:class='block3myblocks'} αρκετές φορές `όταν πατηθεί η πράσινη σημαία`{:class='block3events'}.
 
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 ```blocks3
 when flag clicked
-show //Εμφανίζεται το σχήμα
-set size to (50) % //Όχι πολύ μεγάλο
-go to x: (0) y: (0) //Εμφανίζεται στη μέση
-μοτίβο: επανάληψη (3) ::custom
+show //Shape is displayed 
+set size to (50) % //Not too big
+go to x: (0) y: (0) //Displayed in the middle
+pattern: repeat (3) ::custom
 ```
+
+--- /task ---
+
+
+--- task ---
 
 **Δοκιμή:** Δες πώς μοιάζει το μοτίβο σου κάνοντας κλικ στην πράσινη σημαία για να εκτελέσεις το πρόγραμμά σου.
 

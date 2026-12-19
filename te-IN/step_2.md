@@ -17,13 +17,9 @@
 
 --- /task ---
 
-మీరు పూల రేకులా కనిపించే shape sprite ని చూడగలగాలి.
-
-ఈ ఆకృతితో నమూనాను రూపొందించడానికి మీరు `my blocks`{:class="block3myblocks"}ని ఉపయోగిస్తారు. [Nature Rover](https://projects.raspberrypi.org/te-IN/projects/nature-rover/3){:target="_blank"}లో మీ కోడ్‌ని నిర్వహించడానికి `my blocks`{:class="block3myblocks"}ని సృష్టించడం మరియు [Puzzle Room](https://projects.raspberrypi.org/te-IN/projects/puzzle-room/4){:target=blank"} లో అదే కోడ్‌ను పునరావృతం చేయడం మీకు గుర్తుండవచ్చు. `My blocks`{:class="block3myblocks"}ని వేరే విధంగా చర్యలను తిరిగి ఉపయోగించడానికి కూడా వినియోగించవచ్చు.
-
 --- task ---
 
-`My Blocks`{:class='block3myblocks'}కి వెళ్లి మీ బ్లాక్‌లకు పేరు పెట్టండి (మనము దీనిని `pattern:`{:class="block3myblocks"} అని పిలుస్తాము). మొదటి ఇన్‌పుట్‌ను గుర్తించడానికి `repeat`{:class="block3myblocks"}ని లేబుల్‌గా జోడించండి లేదా ప్రోగ్రామర్ లు పిలిచే విధంగా **parameter**. ఆపై `repeat`{:class="block3myblocks"} అనే **parameter** ని సృష్టించడానికి "Add an Input" పై క్లిక్ చేయండి.
+`My Blocks`{:class='block3myblocks'}కి వెళ్లి మీ బ్లాక్‌లకు పేరు పెట్టండి (మనము దీనిని `pattern:`{:class="block3myblocks"} అని పిలుస్తాము). Click **add a label** and call it `repeat`{:class="block3myblocks"}. Then click **Add an Input - number or text** and create a **parameter** called `repeat`{:class="block3myblocks"}.
 
 
 !['My blocks' బ్లాక్ యొక్క యానిమేషన్ మరియు అదనపు పారామీటర్ జోడించబడుతోంది.](images/add-parameter.gif)
@@ -35,8 +31,6 @@ define pattern: repeat (repeat)
 ```
 
 --- /task ---
-
-నమూనా ఎలా తయారు చేయబడుతుందో రూపొందించడానికి, మొదటి దశ `define pattern`{:class='block3myblocks'}.
 
 --- task ---
 
@@ -53,7 +47,6 @@ repeat (repeat)
 
 --- /task ---
 
-మీరు ఇప్పుడు ఒకే బ్లాక్‌ను అనేక సార్లు కనిపించేలా చేయడానికి `clone`{:class='block3control'} బ్లాక్‌లను ఉపయోగిస్తారు. Sprite పరిమాణం మరియు స్థానాన్ని మార్చడానికి మీరు కోడ్‌ను కూడా జోడించారని నిర్ధారించుకోండి, లేకుంటే sprite లు ఒకదానిపై ఒకటి పేర్చబడి ఉంటాయి మరియు మీరు వాటిని చూడలేరు.
 
 --- task ---
 
@@ -64,28 +57,31 @@ repeat (repeat)
 ```blocks3
 define pattern: repeat (repeat)
 repeat (repeat)
-+ change size by (10) //కాబట్టి మీరు క్లోన్లను చూడవచ్చు
-+ move (5) steps //కాబట్టి మీరు క్లోన్లను చూడవచ్చు
++ change size by (10) //So you can see the clones
++ move (5) steps 
 + create clone of (myself v)
 ```
 
 --- /task ---
 
-**చిట్కా:** `Defining`{:class='block3myblocks'} సాధారణ నమూనా రూపురేఖలను ఇస్తుంది. మీరు ఇప్పుడు `my blocks`{:class="block3myblocks"}తో సృష్టిస్తున్నది స్పిరోగ్రాఫ్ స్టెన్సిల్‌ని సృష్టించడం లాంటిది; ఇది ఒక సాధనం మరియు దానిని ఉపయోగించడం ద్వారా నమూనా తరువాత సృష్టించబడుతుంది.
-
 
 --- task ---
 
-మీ `my blocks`{:class="block3myblocks"}తో నమూనాను సృష్టించండి. `when flag clicked`{:class='block3events'} క్లిక్ చేసినపుడు, `pattern`{:class='block3myblocks'} ను అనేక సార్లు `repeat`{:class='block3myblocks'} కు తీసుకురండి.
+`when flag clicked`{:class='block3events'} క్లిక్ చేసినపుడు, `pattern`{:class='block3myblocks'} ను అనేక సార్లు `repeat`{:class='block3myblocks'} కు తీసుకురండి.
 
 ![Shape sprite.](images/shape_sprite.png)
 ```blocks3
 when flag clicked
-show //ఆకారం ప్రదర్శించబడుతుంది 
-set size to (50) % //చాలా పెద్దది కాదు
-go to x: (0) y: (0) //మధ్యలో ప్రదర్శించబడింది
+show //Shape is displayed 
+set size to (50) % //Not too big
+go to x: (0) y: (0) //Displayed in the middle
 pattern: repeat (3) ::custom
 ```
+
+--- /task ---
+
+
+--- task ---
 
 **పరీక్ష:** మీ ప్రోగ్రామ్‌ని అమలు చేయడానికి ఆకుపచ్చ జెండాను క్లిక్ చేయడం ద్వారా మీ నమూనా ఎలా ఉందో చూడండి.
 

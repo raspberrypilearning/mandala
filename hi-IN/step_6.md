@@ -9,11 +9,9 @@
 </div>
 </div>
 
-आपके पास दो पोशाकें हैं जिनका उपयोग आप अपना रंगीन मंडला बनाने के लिए कर रहे हैं। अपने मंडला को और भी अधिक वैयक्तिकृत करने के लिए कुछ और पोशाकें जोड़ें।
-
 --- task ---
 
-**चुनें:** एक और पोशाक जोड़ें। यहां **Earth** पोशाक को चुना गया है।
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Scratch लाइब्रेरी से Earth की पोशाक।](images/earth_costume.png)
 
@@ -47,8 +45,6 @@
 
 --- /task ---
 
-यह सुनिश्चित करने के लिए कि आप अपने व्यक्तिगत मंडलों को रंग सकते हैं, अपनी पोशाक को पुन: व्यवस्थित कर सकते हैं और पोशाक स्विच को सही संख्या में जांच सकते हैं।
-
 --- task ---
 
 अपनी पोशाक को फिर से व्यवस्थित करें, ताकि सभी सफेद रंग से भरे हुए शीर्ष पर हों, और जो रंगों से भरे हुए हैं वे नीचे हैं, लेकिन फिर भी उसी क्रम में हों।
@@ -57,19 +53,25 @@
 
 --- /task ---
 
-मंडला किस पोशाक में बदलता है करना याद रखें ताकि आप अपने नए मंडलों को रंग सकें। उदाहरण प्रोजेक्ट में, चार मंडला हैं इसलिए हमने पोशाक संख्या को '1' से बदलकर '4' कर दिया है।
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![shape स्प्राइट।](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**परिक्षण:** अपने नए परिधानों में से एक पर स्विच करें और उत्पन्न होने वाले पैटर्न को देखने के लिए हरे झंडे पर क्लिक करें।
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 

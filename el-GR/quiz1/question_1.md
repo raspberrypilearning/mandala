@@ -9,17 +9,17 @@
 --- question ---
 
 ---
-legend: Ερώτηση 1 από 2
+legend: Question 1 of 2
 ---
 
 Στο έργο σου, χρησιμοποίησες κλώνους για να δημιουργήσεις μοτίβα. Δες τον ακόλουθο ορισμό `Οι Εντολές μου`{:class='block3myblocks'}:
 
 ```blocks3
-define pattern (επανάληψη) (μέγεθος) (moμετακίνησηve) (στροφή)
-repeat (επανάληψη)
-change size by (μέγεθος)
-move (μετακίνηση) steps
-turn cw (στροφή) degrees
+define pattern (repeat) (size) (move) (turn)
+repeat (repeat)
+change size by (size)
+move (move) steps
+turn cw (turn) degrees
 create clone of (myself v)
 ```
 
@@ -32,7 +32,7 @@ create clone of (myself v)
 - ( )
 ```blocks3
 when flag clicked
-μοτίβο (3) (10) (0) (90)::custom
+pattern (3) (10) (0) (90)::custom
 ```
   --- feedback ---
 
@@ -44,7 +44,7 @@ when flag clicked
 
 ```blocks3
 when flag clicked
-μοτίβο (4) (10) (100) (90)::custom
+pattern (4) (10) (100) (90)::custom
 ```
 
   --- feedback ---
@@ -57,7 +57,7 @@ when flag clicked
 
 ```blocks3
 when flag clicked
-μοτίβο (4) (10) (0) (90)::custom
+pattern (4) (10) (0) (90)::custom
 ```
 
   --- feedback ---
@@ -70,7 +70,7 @@ when flag clicked
 
 ```blocks3
 when flag clicked
-μοτίβο (4) (10) (0) (360)::custom
+pattern (4) (10) (0) (360)::custom
 ```
 
   --- feedback ---

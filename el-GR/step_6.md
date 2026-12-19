@@ -9,11 +9,9 @@
 </div>
 </div>
 
-Έχεις δύο ενδυμασίες που χρησιμοποιείς για να δημιουργήσεις το χρωματιστό μάνταλά σου. Πρόσθεσε μερικές ακόμη ενδυμασίες για να εξατομικεύσεις το μάνταλά σου ακόμα περισσότερο.
-
 --- task ---
 
-**Επιλογή:** Πρόσθεσε μια άλλη ενδυμασία. Εδώ επιλέχθηκε η ενδυμασία **Earth (Γη)**.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Η ενδυμασία Earth από τη βιβλιοθήκη του Scratch.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@
 
 --- /task ---
 
-Για να βεβαιωθείς ότι μπορείς να χρωματίσεις τα εξατομικευμένα μάνταλα, αναδιάταξε τις ενδυμασίες σου και έλεγε τις ρυθμίσεις ενδυμασίας στον σωστό αριθμό.
-
 --- task ---
 
 Αναδιέταξε τις ενδυμασίες σου, έτσι ώστε όλες αυτές που γεμίζουν με λευκό να είναι στην κορυφή, και αυτές που γεμίζουν με χρώματα να είναι χαμηλότερα προς τα κάτω, αλλά ακόμη στην ίδια σειρά.
@@ -57,19 +53,25 @@
 
 --- /task ---
 
-Θυμήσου να αλλάξεις σε ποια ενδυμασία αλλάζει το μάνταλα, ώστε να μπορείς να χρωματίσεις τα νέα μάνταλά σου. Στο παράδειγμα του έργου, υπάρχουν τέσσερα μάνταλα, έτσι αλλάξαμε τον αριθμό ενδυμασίας από '1' σε '4'
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![Το αντικείμενο σχήματος.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**Δοκιμή:** Άλλαξε σε μία από τις νέες σου ενδυμασίες και πάτησε την πράσινη σημαία για να δεις το μοτίβο που δημιουργείται.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 

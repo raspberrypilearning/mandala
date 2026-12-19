@@ -1,0 +1,41 @@
+---
+title: Mandala
+hero_image: images/banner.png
+description: Crie mandalas geradas por computador no Scratch
+meta_title: Projetos de programação do Scratch para crianças e adolescentes | Mandala
+meta_description: Aprenda a programar no Scratch com os projetos de programação da Raspberry Pi Foundation. Crie um programa Scratch que gera mandalas.
+version: 4
+listed: true
+copyedit: true
+last_tested: "2021-03-26"
+steps:
+  - 
+    title: Você fará
+  - 
+    title: Clone formas para criar um padrão
+  - 
+    title: Crie uma mandala
+    completion:
+      - engaged
+  - 
+    title: Configure seu sprite
+  - 
+    title: Coloração de mandala
+  - 
+    title: Criar outra mandala
+  - 
+    title: Escolha sua mandala
+    completion:
+      - internal
+  - 
+    title: Teste rápido
+    knowledge_quiz:
+      path: quiz1
+      version: 1
+      questions: 2
+      passing_score: 2
+    completion:
+      - external
+  - 
+    title: Challenge
+    challenge: true

@@ -2,7 +2,7 @@
 --- question ---
 
 ---
-legend: 2లో 2వ ప్రశ్న
+legend: Question 2 of 2
 ---
 
 మీ ప్రాజెక్ట్‌లో, మీరు 'My Blocks'{:class='block3myblocks'} ఇన్‌పుట్ ఆధారంగా costume లను మార్చడానికి అదనంగా + ఆపరేటర్‌ని ఉపయోగించారు.
@@ -29,32 +29,40 @@ legend: 2లో 2వ ప్రశ్న
   --- /feedback ---
 
 - ( )
+
+
  ```blocks3
  when flag clicked 
  switch costume to ((costume [number v]) + (1))
  ```
+
   --- feedback ---
 
-ఇది కాస్ట్యూమ్ 2 నుండి కాస్ట్యూమ్ 2 + 1 = 3కి మారుతుంది. కాస్ట్యూమ్ 3 అనేది పారదర్శక గ్లోబ్, పర్పుల్ గ్లోబ్ కాదు.
+This will switch from costume 2 to costume 2 + 1 = 3. Costume 3 is the transparent globe, not the purple globe.
 
   --- /feedback ---
 
 - ( )
+
+
  ```blocks3
  when flag clicked 
  switch costume to ((costume [number v]) - (1))
  ```
+
   --- feedback ---
 
-ఇది కాస్ట్యూమ్ 2 నుండి కాస్ట్యూమ్ 2 + 1 = 1కి మారుతుంది. కాస్ట్యూమ్ 1 అనేది పారదర్శక గ్లోబ్, పర్పుల్ గ్లోబ్ కాదు.
+This will switch from costume 2 to costume 2 - 1 = 1. Costume 1 is the transparent petal, not the purple globe.
 
   --- /feedback ---
 
 - ( )
+
  ```blocks3
  when flag clicked 
  switch costume to ((1)+(1))
  ```
+
   --- feedback ---
 
 ఇది ప్రస్తుతం ఏ costume చూపబడుతున్నా దానితో సంబంధం లేకుండా costume ను `costume 2`{:class='block3looks'}కి మారుస్తుంది.

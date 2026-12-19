@@ -1,6 +1,6 @@
-## ಮುಂದೆ ಏನು?
+## What can you do now?
 
-ನೀವು [Further Scratch](https://projects.raspberrypi.org/kn-IN/pathways/further-scratch) ಮಾರ್ಗವನ್ನು ಅನುಸರಿಸುತ್ತಿದ್ದರೆ, ನೀವು [Swarms, schools, and flocks](https://projects.raspberrypi.org/kn-IN/projects/swarms-schools-flocks) ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಹೋಗಬಹುದು. ಈ ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ, ನೀವು ಪ್ರಾಣಿಗಳ ಗುಂಪಿನ ಸಾದೃಶ್ಯವನ್ನು ಮಾಡಲು ತದ್ರೂಪಗಳನ್ನು ಉಪಯೋಗಿಸುವ ಆಟವನ್ನು ಮಾಡುತ್ತೀರಿ.
+Continue the [Further Scratch](https://projects.raspberrypi.org/en/pathways/further-scratch) pathway, with the [Swarms, schools, and flocks](https://projects.raspberrypi.org/en/projects/swarms-schools-flocks) project. ಈ ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ, ನೀವು ಪ್ರಾಣಿಗಳ ಗುಂಪಿನ ಸಾದೃಶ್ಯವನ್ನು ಮಾಡಲು ತದ್ರೂಪಗಳನ್ನು ಉಪಯೋಗಿಸುವ ಆಟವನ್ನು ಮಾಡುತ್ತೀರಿ.
 
 --- print-only ---
 
@@ -16,5 +16,4 @@
 
 --- /no-print ---
 
-ನೀವು Scratch ನ್ನು ಇನ್ನೂ ಅನ್ವೇಷಿಸಿ ಆನಂದಿಸುವುದಾಧರೆ [ಈ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳ](https://projects.raspberrypi.org/kn-IN/projects?software%5B%5D=scratch&curriculum%5B%5D=%201)ಲ್ಲಿ ಯಾವುದಾದರೂ ಪ್ರಯತ್ನಿಸಬಹುದು.
-
+Or, try out any of [these Scratch projects](https://projects.raspberrypi.org/en/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).

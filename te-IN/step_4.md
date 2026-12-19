@@ -9,11 +9,11 @@
 </div>
 </div>
 
-ప్రస్తుతానికి, మీరు ఉపయోగించే పారామీటర్ విలువలను బట్టి మీ mandala నమూనాలు ప్రతిసారీ మారుతున్నట్లు కనిపించవచ్చు. తర్వాత, మీరు కొత్త `my blocks`{:class="block3myblocks"}ని సృష్టిస్తారు, తద్వారా మీ **mandala** sprite ఎల్లప్పుడూ అదే స్థితిలో ప్రారంభమవుతుంది.
-
 --- task ---
 
-`setup`{:class="block3myblocks"} అనే కొత్త బ్లాక్‌ని సృష్టించడానికి `My Blocks`{:class="block3myblocks"} మెనుని ఉపయోగించండి. బ్లాక్‌లో నాలుగు పారామీటర్‌లు ఉండాలి: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, మరియు `move`{:class="block3myblocks"}. చింతించకండి, మీరు వీటిని మార్చవచ్చు లేదా మరిన్నింటిని తర్వాత జోడించవచ్చు.
+`setup`{:class="block3myblocks"} అనే కొత్త బ్లాక్‌ని సృష్టించడానికి `My Blocks`{:class="block3myblocks"} మెనుని ఉపయోగించండి.
+
+బ్లాక్‌లో నాలుగు పారామీటర్‌లు ఉండాలి: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, మరియు `move`{:class ="block3myblocks"}.
 
 ![Shape sprite.](images/shape_sprite.png)
 
@@ -22,8 +22,6 @@ define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-మీరు తదుపరి దశలో mandala ని రంగురంగులుగా చేసినప్పుడు, `ghost`{:class="block3myblocks"} బ్లాక్ రంగులను పారదర్శకంగా చేస్తుంది కాబట్టి ఆకారాలు ఒకదానిపై ఒకటి అయినప్పుడు, మీరు కలర్ మిక్సింగ్ ప్రభావాన్ని పొందుతారు.
 
 --- task ---
 
