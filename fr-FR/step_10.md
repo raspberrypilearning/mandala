@@ -1,6 +1,6 @@
-## Et ensuite ?
+## What can you do now?
 
-Si tu suis le parcours [Plus de Scratch](https://projects.raspberrypi.org/fr-FR/pathways/further-scratch), tu peux passer au projet [Essaims, bancs et nuées](https://projects.raspberrypi.org/fr-FR/projects/swarms-schools-flocks). Dans ce projet, tu vas faire un jeu qui utilise des clones pour créer une simulation d'un groupe d'animaux.
+Continue the [Further Scratch](https://projects.raspberrypi.org/en/pathways/further-scratch) pathway, with the [Swarms, schools, and flocks](https://projects.raspberrypi.org/en/projects/swarms-schools-flocks) project. Dans ce projet, tu vas faire un jeu qui utilise des clones pour créer une simulation d'un groupe d'animaux.
 
 --- print-only ---
 
@@ -16,12 +16,4 @@ Si tu suis le parcours [Plus de Scratch](https://projects.raspberrypi.org/fr-FR/
 
 --- /no-print ---
 
-Si tu veux t'amuser davantage à explorer Scratch, tu peux essayer l'un de [ces projets](https://projects.raspberrypi.org/fr-FR/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).
-
-***
-Ce projet a été traduit par des bénévoles:
-
-Jonathan Vannieuwkerke
-Michel Arnols
-
-Grâce aux bénévoles, nous pouvons donner aux gens du monde entier la chance d'apprendre dans leur propre langue. Vous pouvez nous aider à atteindre plus de personnes en vous portant volontaire pour la traduction - plus d'informations sur [rpf.io/translate](https://rpf.io/translate).
+Or, try out any of [these Scratch projects](https://projects.raspberrypi.org/en/projects?software%5B%5D=scratch&curriculum%5B%5D=%201).

@@ -9,11 +9,9 @@
 </div>
 </div>
 
-तुमच्याकडे दोन कॉश्चुम आहेत जे तुम्ही तुमचा रंगीत मंडल तयार करण्यासाठी वापरत आहात. तुमचे मंडल अधिक जास्त वैयक्तिक करण्यासाठी आणखी काही कॉश्चुम जोडा.
-
 --- task ---
 
-**निवडा:** दुसरा कॉश्चुम जोडा. येथे **Earth** कॉश्चुम निवडलेला आहे.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Scratch लायब्ररी मधून Earth कॉश्चुम.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@
 
 --- /task ---
 
-खात्री करण्यासाठी, तुमच्या वैयक्तिक मंडल ला तुम्ही रंग देऊ शकता, तुमचे कॉश्चुमचा पुन्हा क्रम लावू शकता आणि कॉश्चुम योग्य नंबरला बदलला का ते तपासू शकता.
-
 --- task ---
 
 तुमच्या कॉश्चुमचा पुन्हा क्रम लावा, जेणेकरून सर्व पांढरा रंग भरलेले वरच्या भागात येतील, आणि रंग भरलेले सर्व खालच्या भागात येतील, परंतु तरीही त्याच क्रमात.
@@ -57,19 +53,25 @@
 
 --- /task ---
 
-मंडल कोणता कॉश्चुम बदलतो ते लक्षात ठेवा जेणेकरून तुम्ही तुमच्या नवीन मंडल ला रंग देऊ शकता. उदाहरण प्रोजेक्टमध्ये, चार मंडल आहेत त्यामुळे आपण कॉश्चुम संख्या 1 ते 4 बदलतो
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![shape स्प्राईट.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**चाचणी:** तुमच्या कॉश्चुम पैकी एक बदला आणि निर्माण झालेला पॅटर्न बघण्यासाठी हिरव्या झेंड्यावर क्लिक करा.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 

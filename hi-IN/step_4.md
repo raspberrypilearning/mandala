@@ -9,11 +9,11 @@
 </div>
 </div>
 
-इस समय, आपके द्वारा उपयोग किए जाने वाले पैरामीटर मानों के आधार पर, आपके मंडला पैटर्न हर बार बदलते हुए दिखाई दे सकते हैं। इसके बाद, आप एक नया `my blocks`{:class="block3myblocks"} बनाएंगे, ताकि आपका **mandala** स्प्राइट हमेशा उसी अवस्था में शुरू हो।
-
 --- task ---
 
-`setup`{:class="block3myblocks"} नामक एक नया ब्लॉक बनाने के लिए `My Blocks`{:class="block3myblocks"} मेनू का उपयोग करें। ब्लॉक में चार पैरामीटर होने चाहिए: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, और `move`{:class="block3myblocks"}। चिंता न करें, आप इन्हें बदल सकते हैं या बाद में और जोड़ सकते हैं।
+`setup`{:class="block3myblocks"} नामक एक नया ब्लॉक बनाने के लिए `My Blocks`{:class="block3myblocks"} मेनू का उपयोग करें।
+
+ब्लॉक में चार पैरामीटर होने चाहिए: `size`{:class="block3myblocks"}, `ghost`{:class="block3myblocks"}, `y`{:class="block3myblocks"}, और `move`{:class="block3myblocks"}।
 
 ![shape स्प्राइट।](images/shape_sprite.png)
 
@@ -22,8 +22,6 @@ define setup: size (size) ghost (ghost) y (y) move (move)
 ```
 
 --- /task ---
-
-जब आप अगले चरण में मंडला को रंग-बिरंगा बनाते हैं, तो `ghost`{:class="block3myblocks"} ब्लॉक रंगों को पारदर्शी बना देगा, ताकी जब आकार अतिछादित होते हैं, तो आपको एक रंग मिश्रण प्रभाव मिलेगा।
 
 --- task ---
 
@@ -61,7 +59,7 @@ pattern: repeat (6) size (10) move (90) turn (30) ::custom
 
 --- task ---
 
-झंडे पर क्लिक करके और तैयार किये गए पैटर्न को देख कर अपने कोड का **परिक्षण** करें । फिर, पैरामीटर के मानों को तब तक बदलें जब तक आपके पास वह पैटर्न न हो जो आपको पसंद हो।
+झंडे पर क्लिक करके और तैयार किये गए पैटर्न को देख कर अपने कोड का **परिक्षण ** करें । फिर, पैरामीटर के मानों को तब तक बदलें जब तक आपके पास वह पैटर्न न हो जो आपको पसंद हो।
 
 --- /task ---
 

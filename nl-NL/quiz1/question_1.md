@@ -9,17 +9,17 @@ Veel plezier!
 --- question ---
 
 ---
-legend: Vraag 1 van 2
+legend: Question 1 of 2
 ---
 
 In je project heb je klonen gebruikt om patronen te maken. Kijk naar de volgende `Mijn blokken`{:class='block3myblocks'} definitie:
 
 ```blocks3
-define patroon (herhaal) (grootte) (beweeg) (draai)
-repeat (herhaal)
-change size by (grootte)
-move (beweeg) steps
-turn cw (draai) degrees
+define pattern (repeat) (size) (move) (turn)
+repeat (repeat)
+change size by (size)
+move (move) steps
+turn cw (turn) degrees
 create clone of (myself v)
 ```
 
@@ -32,7 +32,7 @@ Welke van de volgende combinaties van codeblokken zou het bovenstaande patroon m
 - ( )
 ```blocks3
 when flag clicked
-patroon (3) (10) (0) (90)::custom
+pattern (3) (10) (0) (90)::custom
 ```
   --- feedback ---
 
@@ -44,7 +44,7 @@ Dit zou slechts drie klonen maken, en er zijn vier in de afbeelding.
 
 ```blocks3
 when flag clicked
-patroon (4) (10) (100) (90)::custom
+pattern (4) (10) (100) (90)::custom
 ```
 
   --- feedback ---
@@ -57,7 +57,7 @@ Dit zou de kloon laten bewegen met `100` stappen, maar alle klonen in de afbeeld
 
 ```blocks3
 when flag clicked
-patroon (4) (10) (0) (90)::custom
+pattern (4) (10) (0) (90)::custom
 ```
 
   --- feedback ---
@@ -70,7 +70,7 @@ Ja, deze code maakt 4 blaadjes, die elk met 10 in grootte toenemen. Elk blaadje 
 
 ```blocks3
 when flag clicked
-patroon (4) (10) (0) (360)::custom
+pattern (4) (10) (0) (360)::custom
 ```
 
   --- feedback ---

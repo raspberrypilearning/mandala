@@ -1,0 +1,41 @@
+---
+title: ماندالا
+hero_image: images/banner.png
+description: أنشئ أشكال ماندالا بالحاسوب باستخدام سكراتش (Scratch)
+meta_title: مشاريع البرمجة بسكراتش (Scratch) للأطفال والمراهقين | ماندالا
+meta_description: تعلّم البرمجة بسكراتش (Scratch) من خلال مشاريع Raspberry Pi Foundation للأطفال والمراهقين. أنشئ به برنامجًا يولّد أشكال ماندالا.
+version: 4
+listed: true
+copyedit: true
+last_tested: "2021-03-26"
+steps:
+  - 
+    title: ما ستنشئه
+  - 
+    title: استنسخ الأشكال لتكوين نمط
+  - 
+    title: اصنع ماندالا
+    completion:
+      - engaged
+  - 
+    title: هيّئ كائنك
+  - 
+    title: تلوين الماندالا
+  - 
+    title: أنشئ ماندالا أخرى
+  - 
+    title: اختر الماندالا الخاصة بك
+    completion:
+      - internal
+  - 
+    title: اختبار سريع
+    knowledge_quiz:
+      path: quiz1
+      version: 1
+      questions: 2
+      passing_score: 2
+    completion:
+      - external
+  - 
+    title: التحدي
+    challenge: true

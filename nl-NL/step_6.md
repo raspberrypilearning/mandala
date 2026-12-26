@@ -9,11 +9,9 @@ Je kan nu heel gemakkelijk nog een mandala maken met je geoptimaliseerde codeblo
 </div>
 </div>
 
-Je hebt twee uiterlijken die je gebruikt om je gekleurde mandala te maken. Voeg wat meer uiterlijken toe om je mandala nog meer persoonlijk te maken.
-
 --- task ---
 
-**Kies:** Voeg nog een uiterlijk toe. Hier is het **Earth** uiterlijk gekozen.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Het Earth-uiterlijk uit de Scratch-bibliotheek.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@ Herhaal dit proces nog een paar keer met verschillende vector kostuums, zodat je
 
 --- /task ---
 
-Om ervoor te zorgen dat je je gepersonaliseerde mandala's kunt kleuren, kun je je uiterlijken opnieuw ordenen en op het juiste nummer controleren.
-
 --- task ---
 
 Verander de volgorde van je kostuums, zodat alle met wit gevulde kostuums aan de bovenkant staan, en de met kleuren gevulde kostuums lager zijn, maar nog steeds in dezelfde volgorde.
@@ -57,19 +53,25 @@ Verander de volgorde van je kostuums, zodat alle met wit gevulde kostuums aan de
 
 --- /task ---
 
-Vergeet niet om te veranderen naar welk uiterlijk de mandala overschakelt, zodat je je nieuwe mandala's kunt kleuren. In het voorbeeldproject zijn er vier mandala's, dus hebben we het kostuumnummer veranderd van '1' in '4'
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![De vorm sprite.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**Test:** Ga naar een van je nieuwe uiterlijken en klik op de groene vlag om het gegenereerde patroon te zien.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 
