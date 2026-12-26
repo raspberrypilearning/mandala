@@ -9,11 +9,9 @@
 </div>
 </div>
 
-ನಿಮ್ಮ ಬಣ್ಣ ತುಂಬಿದ ಮಂಡಲವನ್ನು ರಚಿಸಲು ನೀವು ಉಪಯೋಗಿಸುವ ಎರಡು ಉಡುಪುಗಳು ಇವೆ. ನಿಮ್ಮ ಮಂಡಲವನ್ನು ಇನ್ನಷ್ಟು ವಯಕ್ತಿಕಗೊಳಿಸಲು ಇನ್ನಷ್ಟು ಉಡುಪುಗಳನ್ನು ಸೇರಿಸಿ.
-
 --- task ---
 
-**ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳಿ:** ಇನ್ನೊಂದು ಉಡುಪನ್ನು ಸೇರಿಸಿ. ಇಲ್ಲಿ **Earth** ಉಡುಪನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳಲಾಗಿದೆ.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Scratch ಗ್ರಂಥಾಲಯದಿಂದ Earth ಉಡುಪು.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@
 
 --- /task ---
 
-ನಿಮ್ಮ ವಯಕ್ತಿಕಗೊಳಿಸಿದ ಮಂಡಲಗಳಿಗೆ ನೀವು ಬಣ್ಣ ತುಂಬಬಹುದು ಎಂಬುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು, ನಿಮ್ಮ ಉಡುಪುಗಳನ್ನು ಮರುಕ್ರಮಗೊಳಿಸಿ ಮತ್ತು ಉಡುಪು ಸರಿಯಾದ ಸಂಖ್ಯೆಗೆ ಬದಲಾಗುತ್ತದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ.
-
 --- task ---
 
 ನಿಮ್ಮ ಉಡುಪುಗಳನ್ನು ಮರುಕ್ರಮಗೊಳಿಸಿ, ಅದರಿಂದ ಬಿಳಿಬಣ್ಣದಿಂದ ತುಂಬಿರುವವುಗಳು ಮೇಲಿರುತ್ತವೆ, ಮತ್ತು ಬಣ್ಣದಿಂದ ತುಂಬಿರುವವುಗಳು ಕೆಳಗಡೆ ಇರುತ್ತವೆ, ಆದರೆ ಅದೇ ಕ್ರಮದಲ್ಲಿರುತ್ತವೆ.
@@ -57,19 +53,25 @@
 
 --- /task ---
 
-ನಿಮ್ಮ ಹೊಸ ಮಂಡಲಗಳಿಗೆ ನೀವು ಬಣ್ಣ ತುಂಬಿಸಲು ಸಾಧ್ಯವಾಗುವಂತೆ ಮಾಡಲು ಯಾವ ಉಡುಪಿಗೆ ಪರಿವರ್ತನೆಯಾಗುತ್ತದೆ ಎಂಬುವುದನ್ನು ಬದಲಾಯಿಸಲು ಮರೆಯಬೇಡಿ. ಉದಾಹರಣೆಯ ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ, ನಾಲ್ಕು ಮಂಡಲಗಳಿವೆ ಆದುದರಿಂದ ನಾವು ಉಡುಪು ಸಂಖ್ಯೆಯನ್ನು'1' ರಿಂದ '4 ಕ್ಕೆ' ಬದಲಾಯಿಸಿದೆವು
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![ಆಕಾರ ಸ್ಪ್ರೈಟ್.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**ಪರೀಕ್ಷೆ:** ನಿಮ್ಮ ಯಾವುದಾದರೊಂದು ಹೊಸ ಉಡುಪಿಗೆ ಬದಲಾಗಿ ಮತ್ತು ಉತ್ಪತ್ತಿಯಾಗುವ ವಿನ್ಯಾಸವನ್ನು ನೋಡಲು ಹಸಿರು ಬಾವುಟವನ್ನು ಕ್ಲಿಕ್‌ ಮಾಡಿ.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 

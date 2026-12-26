@@ -1,21 +1,38 @@
-## Améliorer ton projet
+## Challenge
 
 <div style="display: flex; flex-wrap: wrap">
 <div style="flex-basis: 200px; flex-grow: 1; margin-right: 15px;">
-Fais bouger tes mandalas comme un kaléidoscope.
+Can you complete these challenges?
 </div>
 </div>
 
-Tu peux ajouter quelques blocs pour que tes clones se déplacent quand une touche est pressée ou quand un sprite est cliqué pour une relaxation supplémentaire. Tu peux aussi ajouter une musique douce.
+--- task ---
 
-![Mandala animé avec clones en mouvement.](images/step_9.gif)
+Have your clones move around when a key is pressed or when a sprite is clicked on for some extra relaxation.
+
+![Animated mandala with moving clones.](images/step_9.gif)
+
+--- /task ---
+
+--- task ---
+
+Have some gentle music play when your clones begin to move.
+
+--- /task ---
+
+--- task ---
+
+Create your own new costume with the paint tool.
+
+--- /task ---
+
 
 --- collapse ---
 ---
-title: Le projet terminé
+title: Completed project
 ---
 
-Tu peux voir le [projet terminé ici](https://scratch.mit.edu/projects/792730591/){:target="_blank"}.
+Tu peux voir le [projet terminé ici](https://scratch.mit.edu/projects/536953224/){:target="_blank"}.
 
 --- /collapse ---
 

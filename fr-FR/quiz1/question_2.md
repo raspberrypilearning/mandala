@@ -2,7 +2,7 @@
 --- question ---
 
 ---
-legend: Question 2 sur 2
+legend: Question 2 of 2
 ---
 
 Dans ton projet, tu as utilisé l'opérateur d'addition « + » pour modifier les costumes en fonction d'une entrée « Mes Blocs ».

@@ -9,11 +9,9 @@
 </div>
 </div>
 
-మీరు మీ రంగుల mandala ని సృష్టించడానికి ఉపయోగించే రెండు costume లు ఉన్నాయి. మీ mandala ని మరింత వ్యక్తిగతీకరించడానికి మరికొన్ని costume లను జోడించండి.
-
 --- task ---
 
-**ఎంచుకోండి:** మరొక costume జోడించండి. ఇక్కడ **Earth** costume ఎంచుకోబడింది.
+Choose a vector costume to add, such as `Earth`{:class="block3looks"}.
 
 ![Scratch లైబ్రరీ నుండి Earth costume.](images/earth_costume.png)
 
@@ -47,8 +45,6 @@
 
 --- /task ---
 
-మీరు మీ వ్యక్తిగతీకరించిన mandala లకు రంగు వేయగలరని నిర్ధారించుకోవడానికి, మీ costume లను తిరిగి అమర్చండి మరియు సరైన నంబర్‌కు costume స్విచ్‌ అయ్యేలా తనిఖీ చేయండి.
-
 --- task ---
 
 మీ costume ల యొక్క క్రమాన్ని మార్చుకోండి, తద్వారా తెలుపు రంగుతో నిండినవి ఎగువన ఉంటాయి మరియు రంగులతో నిండినవి క్రిందికి ఉంటాయి, కానీ ఇప్పటికీ అదే క్రమంలో ఉంటాయి.
@@ -57,19 +53,25 @@
 
 --- /task ---
 
-మీరు మీ కొత్త mandala లకు రంగులు వేయగలిగేలా mandala ఏ costume లకు మారుతుందో గుర్తుంచుకోండి. ఉదాహరణ ప్రాజెక్ట్‌లో, నాలుగు mandalas ఉన్నాయి కాబట్టి మనము costume నంబర్‌ను '1' నుండి '4'కి మార్చాము
+--- task ---
+
+Choose a white costume in the **Costumes** tab for your new mandala. In the `when this sprite clicked`{:class="block3events"} script, choose its coloured partner from the costume menu. For the white `Earth`{:class="block3looks"} costume, choose the purple `Earth2`{:class="block3looks"}.
 
 ![Shape sprite.](images/shape_sprite.png)
 
 ```blocks3
 when this sprite clicked
-+ switch costume to ((answer) + (4))
++ switch costume to (Earth2 v)
 change [color v] effect by (25)
 ```
 
+--- /task ---
+
+## Now run your code
+
 --- task ---
 
-**పరీక్ష:** మీ కొత్త costume లలో ఒకదానికి మారండి మరియు రూపొందించబడిన నమూనాను చూడటానికి ఆకుపచ్చ జెండాను క్లిక్ చేయండి.
+Click the green flag to draw your new shape. Click a clone to colour it, then click it again to change its colour.
 
 --- /task ---
 

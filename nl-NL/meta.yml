@@ -9,18 +9,26 @@ listed: true
 copyedit: true
 last_tested: "2021-03-26"
 steps:
-  - title: Je gaat maken
-  - title: Maak een patroon door vormen te klonen
-  - title: Maak een mandala
+  - 
+    title: Je gaat maken
+  - 
+    title: Maak een patroon door vormen te klonen
+  - 
+    title: Maak een mandala
     completion:
       - engaged
-  - title: Stel je sprite in
-  - title: Mandala inkleuren
-  - title: Maak nog een mandala
-  - title: Kies je mandala
+  - 
+    title: Stel je sprite in
+  - 
+    title: Mandala inkleuren
+  - 
+    title: Maak nog een mandala
+  - 
+    title: Kies je mandala
     completion:
       - internal
-  - title: Snelle quiz
+  - 
+    title: Snelle quiz
     knowledge_quiz:
       path: quiz1
       version: 1
@@ -28,4 +36,6 @@ steps:
       passing_score: 2
     completion:
       - external
-  - title: Verbeter je project
+  - 
+    title: Challenge
+    challenge: true
